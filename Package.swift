@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let bnbPackageVersion: Version = "1.18.7"
+let bnbPackageVersion: Version = "1.19.0"
 
 let package = Package(
     name: "BNBFaceAttributes",
@@ -46,8 +46,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BNBFaceAttributes",
-            url: "https://d2cm7wtcqqw29.cloudfront.net/1.18.7/BNBFaceAttributes.zip",
-            checksum: "6cb6e7461e8aeb54ecb63a3c58a6a30e16161fa680b0d6460a5b71638ceafb2a"
+            url: "https://d2cm7wtcqqw29.cloudfront.net/1.19.0/BNBFaceAttributes.zip",
+            checksum: "b8872dc10e49513b32a606b2044cb958bdc1142ea49833de8ba1b8069c7cce7a"
         ),
         .target(
             name: "BNBFaceAttributes_BNBSdkCore",
